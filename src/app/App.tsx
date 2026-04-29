@@ -68,14 +68,14 @@ const MENU_DATA = {
     label: 'Qadam',
     logo: 'qadam.jpeg',
     items: [
-      { name: 'Носки', price: 17000, description: 'S, M, L, XL', ingredients: 'Qadam', image: 'qad1.jpeg' },
+      { name: 'Носки', price: 2000, description: 'S, M, L, XL', ingredients: 'Qadam', image: 'qad1.jpeg' },
     ]
   },
   drinks: {
     label: 'Kasym',
     logo: 'kasym.jpeg',
     items: [
-      { name: 'Национальный костюм', price: 17000, description: 'S, M, L, XL', ingredients: 'Kasym', image: 'kas1.jpeg' },
+      { name: 'Национальный костюм', price: 40000, description: 'S, M, L, XL', ingredients: 'Kasym', image: 'kas1.jpeg' },
           ]
   },
 };
